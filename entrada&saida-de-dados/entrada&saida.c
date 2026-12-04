@@ -12,7 +12,7 @@ int main()
 	
 	printf("a idade digitada foi %d\n", idade);
 	
-	printf("a sua idade daqui 10 anos será %d\n", idadefutura);
+	printf("a sua idade daqui 10 anos serÃ¡ %d\n", idadefutura);
 	
 	system("pause");
 	
