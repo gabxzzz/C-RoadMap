@@ -8,13 +8,14 @@ int main()
     srand(time(NULL));
     char resposta;
     
-
+    //do while que reinicia o jogo caso usuario queira jogar dnv
     do
     {
         int numero = rand() % 101;
         int chute = 0;
         int tentativas = 0;
         int rodada = 10;
+        //do while que recomeça o jogo caso o chute for diferente do numero        
         do
         {   
             
@@ -22,10 +23,10 @@ int main()
             scanf("%d", &chute);
             tentativas++;
             rodada--;
-
+            //if que verifica quantidade de tentativas 
             if (tentativas < 10)
             {
-                
+                //if que diz se o chute ta mais alto, baixo ou certo        
                 if (chute > numero)
                 {
                     printf("seu chute foi mais alto\n");
@@ -42,7 +43,7 @@ int main()
             }
             else
             {
-                printf("suas tentativas acabaram");
+                printf("suas tentativas acabaram o numero secreto era %d\n", numero);
                 break;
             }
             
@@ -59,4 +60,3 @@ int main()
 
     return 0;
 }
-//que codigo feio mds desculpa
